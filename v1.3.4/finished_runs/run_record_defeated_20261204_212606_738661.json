@@ -1,0 +1,626 @@
+{
+  "recorded_at": "2026-12-04T21:26:06",
+  "language": "zh",
+  "run_status": "DEFEATED",
+  "easter_egg_run": false,
+  "level_reached": 1,
+  "total_levels": 3,
+  "explored_rooms": 19,
+  "room_multi": 2.7,
+  "achievements_unlocked_this_run": [],
+  "final_status": {
+    "hp": 0,
+    "max_hp": 25,
+    "atk": 8,
+    "def": 7,
+    "gold": 33,
+    "weapons": [
+      "[T1] 燼牙闊劍（ATK +2）"
+    ],
+    "equipments": [
+      "[T1] 軍閥雙態戰甲（按 [T] 切換：[ATK +3 啟用中] 或 DEF +3）",
+      "[T1] 血鑄重甲（DEF +3，最大生命 -3） {荊棘 round(10%敵方ATK*1) @50%機率}",
+      "[T2] 翡翠生命壁壘（DEF +4，最大生命 +8）"
+    ],
+    "consumables": []
+  },
+  "summary": {
+    "bard_summary": "在第一層的晨霧裡，你揮動燼牙闊劍，英魂仍燃於晨霧\n軍閥雙態戰甲切換攻守，血鑄重甲相扶持，直到晨霧\n翡翠生命壁壘護你周全，金幣三十三枚作伴至鐘聲\n末日鐘擺・克洛諾斯前倒下，留給世界的只有鐘聲\n三件護具與一柄燼牙闊劍成就旅途的篇章，化作歸途\n雖然敗北於此，你的故事仍在風中閃耀，照亮歸途",
+    "run_log": [
+      "在第 1 層擊敗了 2 隻鐵背重甲蟲，獲得 $9 金幣。",
+      "在第 1 層完成了金幣奇遇，獲得 $8。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層擊敗了 1 隻攻城重錘手、1 隻地城潛行者、1 隻苔蘚蹣跚怪，獲得 $8 金幣。",
+      "在第 1 層擊敗了 1 隻鐵背重甲蟲、1 隻地城潛行者，獲得 $7 金幣。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪，獲得 $6 金幣。",
+      "在第 1 層完成了金幣奇遇，獲得 $8。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻地城潛行者，獲得 $9 金幣。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層擊敗了 1 隻鐵背重甲蟲、1 隻地城潛行者，獲得 $8 金幣。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪，獲得 $8 金幣。",
+      "在第 1 層倒在了「末日鐘擺・克洛諾斯」手下。"
+    ],
+    "recent_memory": [
+      "Heal Q: 你要先用癒水淨化傷口再踏入下一房，還是先用癒水增強護具再踏入？原因是這個選擇會影響你在下一房間的存活與恢復速度。 | A: heal the wound first, that's protecting myself more -> +1 HP",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪，獲得 $8 金幣。",
+      "在第 1 層倒在了「末日鐘擺・克洛諾斯」手下。"
+    ]
+  },
+  "raw_state": {
+    "active_language": "zh",
+    "run_status": "DEFEATED",
+    "current_level": 1,
+    "room_multi": 2.7,
+    "curr_coord": [
+      1,
+      4
+    ],
+    "last_room_type": "normal_fight",
+    "used_boss_ids": [
+      "boss_doomsday_pendulum"
+    ],
+    "completed_floors_explored": 0,
+    "encounter_correct_count": 7,
+    "easter_egg_run": false,
+    "player": {
+      "hp": 0.0,
+      "base_max_hp": 20.0,
+      "max_hp": 25.0,
+      "base_atk": 3.0,
+      "base_def": 0.0,
+      "gold": 33,
+      "weapons": [
+        {
+          "id": "wpn_cinderfang",
+          "name": "燼牙闊劍",
+          "slot_type": "weapon",
+          "stat_bonuses": {
+            "atk": 2.0,
+            "def": 0.0,
+            "max_hp": 0.0
+          },
+          "heal_amount": 0.0,
+          "price": 10,
+          "tier": 1,
+          "tier_rand": 0.0,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        }
+      ],
+      "equipments": [
+        {
+          "id": "eqp_warlords_battlegear",
+          "name": "軍閥雙態戰甲",
+          "slot_type": "equipment",
+          "stat_bonuses": {
+            "atk": 3.0,
+            "def": 3.0,
+            "max_hp": 0.0
+          },
+          "heal_amount": 0.0,
+          "price": 10,
+          "tier": 1,
+          "tier_rand": 0.0,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [
+            "atk",
+            "def"
+          ],
+          "active_toggle_mode": "atk",
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        },
+        {
+          "id": "eqp_bloodforged_carapace",
+          "name": "血鑄重甲",
+          "slot_type": "equipment",
+          "stat_bonuses": {
+            "atk": 0.0,
+            "def": 3.0,
+            "max_hp": -3.0
+          },
+          "heal_amount": 0.0,
+          "price": 12,
+          "tier": 1,
+          "tier_rand": 0.0,
+          "affixes": {
+            "thorns": {
+              "mode": "enemy_atk_tier_scaled",
+              "reflect_ratio": 0.1,
+              "tier": 1,
+              "probability": 0.5
+            }
+          },
+          "min_hp_after_equip": 5.0,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        },
+        {
+          "id": "eqp_verdant_bulwark",
+          "name": "翡翠生命壁壘",
+          "slot_type": "equipment",
+          "stat_bonuses": {
+            "atk": 0.0,
+            "def": 4.0,
+            "max_hp": 8.0
+          },
+          "heal_amount": 0.0,
+          "price": 13,
+          "tier": 2,
+          "tier_rand": 0.4188441255218449,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        }
+      ],
+      "consumables": []
+    },
+    "current_map": {
+      "level_num": 1,
+      "start_coord": [
+        1,
+        1
+      ],
+      "boss_coord": [
+        1,
+        4
+      ],
+      "rooms": [
+        {
+          "coord": [
+            1,
+            1
+          ],
+          "room_type": "start",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            1,
+            4
+          ],
+          "room_type": "boss",
+          "explored": true,
+          "resolved": false
+        },
+        {
+          "coord": [
+            4,
+            0
+          ],
+          "room_type": "gold_event",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            3,
+            1
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            0,
+            2
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            2,
+            2
+          ],
+          "room_type": "heal_event",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            1,
+            0
+          ],
+          "room_type": "gold_event",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            1,
+            3
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            3,
+            0
+          ],
+          "room_type": "shop",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            3,
+            3
+          ],
+          "room_type": "heal_event",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            0,
+            1
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            1,
+            2
+          ],
+          "room_type": "heal_event",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            2,
+            1
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            3,
+            2
+          ],
+          "room_type": "shop",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            4,
+            1
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            0,
+            0
+          ],
+          "room_type": "shop",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            0,
+            3
+          ],
+          "room_type": "heal_event",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            2,
+            0
+          ],
+          "room_type": "heal_event",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            2,
+            3
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        }
+      ],
+      "edges": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    "run_log": [
+      "在第 1 層擊敗了 2 隻鐵背重甲蟲，獲得 $9 金幣。",
+      "在第 1 層完成了金幣奇遇，獲得 $8。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層擊敗了 1 隻攻城重錘手、1 隻地城潛行者、1 隻苔蘚蹣跚怪，獲得 $8 金幣。",
+      "在第 1 層擊敗了 1 隻鐵背重甲蟲、1 隻地城潛行者，獲得 $7 金幣。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪，獲得 $6 金幣。",
+      "在第 1 層完成了金幣奇遇，獲得 $8。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻地城潛行者，獲得 $9 金幣。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層擊敗了 1 隻鐵背重甲蟲、1 隻地城潛行者，獲得 $8 金幣。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪，獲得 $8 金幣。",
+      "在第 1 層倒在了「末日鐘擺・克洛諾斯」手下。"
+    ],
+    "recent_memory": [
+      "Heal Q: 你要先用癒水淨化傷口再踏入下一房，還是先用癒水增強護具再踏入？原因是這個選擇會影響你在下一房間的存活與恢復速度。 | A: heal the wound first, that's protecting myself more -> +1 HP",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪，獲得 $8 金幣。",
+      "在第 1 層倒在了「末日鐘擺・克洛諾斯」手下。"
+    ]
+  }
+}

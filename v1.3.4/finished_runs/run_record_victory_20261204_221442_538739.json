@@ -1,0 +1,272 @@
+{
+  "recorded_at": "2026-12-04T22:14:42",
+  "language": "zh",
+  "run_status": "VICTORY",
+  "easter_egg_run": false,
+  "level_reached": 3,
+  "total_levels": 3,
+  "explored_rooms": 33,
+  "room_multi": 6.9,
+  "achievements_unlocked_this_run": [],
+  "final_status": {
+    "hp": 49,
+    "max_hp": 49,
+    "atk": 17,
+    "def": 14,
+    "gold": 100,
+    "weapons": [
+      "[T4] 低語毒匕（ATK +8）"
+    ],
+    "equipments": [
+      "[T2] 血鑄重甲（DEF +8，最大生命 -3）",
+      "[T2] 軍閥雙態戰甲（按 [T] 切換：[ATK +6 啟用中] 或 DEF +6）",
+      "[T3] 翡翠生命壁壘（DEF +6，最大生命 +12） {荊棘 9 傷害 @30%機率}"
+    ],
+    "consumables": [
+      "[T2] 緋紅治癒露水（恢復 +10 生命）",
+      "[T4] 狂戰士烈酒（限戰鬥中且HP>10：ATK x2、DEF=0、消耗 10 HP，持續 1 回合）"
+    ]
+  },
+  "summary": {
+    "bard_summary": "勝利歸來，酒館燈影為你長久照光\n握著 [T4] 低語毒匕，ATK 17 的鋒芒鋼\n身披 [T2] 血鑄重甲與 [T3] 翡翠生命壁壘，DEF 14、最大生命 49 仍有香\n第3層擊破神盾巨像奧瑞利烏斯，獲得 45 金幣，名聲久留長\n金幣共 100，攜著緋紅露水與狂戰烈酒，同行仍在傍",
+    "run_log": [
+      "在第 1 層擊敗了 2 隻地城潛行者、1 隻鐵背重甲蟲，獲得 $8 金幣。",
+      "在第 1 層完成了金幣奇遇，獲得 $8。",
+      "在第 1 層擊敗了 1 隻地城潛行者、1 隻苔蘚蹣跚怪，獲得 $10 金幣。",
+      "在第 1 層完成了金幣奇遇，獲得 $8。",
+      "在第 1 層擊敗了 1 隻攻城重錘手，獲得 $7 金幣。",
+      "在第 1 層擊敗了 2 隻鐵背重甲蟲、1 隻地城潛行者，獲得 $6 金幣。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層擊敗了 1 隻地城潛行者，獲得 $7 金幣。",
+      "在第 1 層靜謐靈泉休整，恢復了 2 生命。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻地城潛行者，獲得 $5 金幣。",
+      "在第 1 層擊敗了 猩紅鏡魔・桑吉斯，獲得 $15 金幣。",
+      "在第 2 層擊敗了 2 隻苔蘚蹣跚怪，獲得 $15 金幣。",
+      "在第 2 層完成了金幣奇遇，獲得 $0。",
+      "在第 2 層擊敗了 1 隻鐵背重甲蟲、1 隻攻城重錘手，獲得 $13 金幣。",
+      "在第 2 層擊敗了 1 隻攻城重錘手、1 隻地城潛行者，獲得 $11 金幣。",
+      "在第 2 層擊敗了 1 隻鐵背重甲蟲、1 隻攻城重錘手，獲得 $14 金幣。",
+      "在第 2 層擊敗了 鏡棘君王・薇絲佩拉，獲得 $30 金幣。",
+      "在第 3 層完成了金幣奇遇，獲得 $6。",
+      "在第 3 層完成了金幣奇遇，獲得 $6。",
+      "在第 3 層擊敗了 神盾巨像・奧瑞利烏斯，獲得 $45 金幣。"
+    ],
+    "recent_memory": [
+      "Gold Q: 白天你能看見它，晚上卻看不見它，陪你走路卻從不靠近，這是什麼？ | A: shadow -> $6",
+      "Gold Q: 遇到可疑寶箱，最安全的測試方式是先用什麼做測試？ | A: observe twice -> $6",
+      "在第 3 層擊敗了 神盾巨像・奧瑞利烏斯，獲得 $45 金幣。"
+    ]
+  },
+  "raw_state": {
+    "active_language": "zh",
+    "run_status": "VICTORY",
+    "current_level": 4,
+    "room_multi": 6.9,
+    "curr_coord": [
+      0,
+      4
+    ],
+    "last_room_type": "start",
+    "used_boss_ids": [
+      "boss_crimson_mirror",
+      "boss_mirrorthorn_sovereign",
+      "boss_aegis_colossus"
+    ],
+    "completed_floors_explored": 33,
+    "encounter_correct_count": 6,
+    "easter_egg_run": false,
+    "player": {
+      "hp": 49.0,
+      "base_max_hp": 40.0,
+      "max_hp": 49.0,
+      "base_atk": 3.0,
+      "base_def": 0.0,
+      "gold": 100,
+      "weapons": [
+        {
+          "id": "wpn_whisperfang",
+          "name": "低語毒匕",
+          "slot_type": "weapon",
+          "stat_bonuses": {
+            "atk": 8.0,
+            "def": 0.0,
+            "max_hp": 0.0
+          },
+          "heal_amount": 0.0,
+          "price": 27,
+          "tier": 4,
+          "tier_rand": 0.22122449914247394,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        }
+      ],
+      "equipments": [
+        {
+          "id": "eqp_bloodforged_carapace",
+          "name": "血鑄重甲",
+          "slot_type": "equipment",
+          "stat_bonuses": {
+            "atk": 0.0,
+            "def": 8.0,
+            "max_hp": -3.0
+          },
+          "heal_amount": 0.0,
+          "price": 12,
+          "tier": 2,
+          "tier_rand": 0.40137644129400574,
+          "affixes": {},
+          "min_hp_after_equip": 5.0,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        },
+        {
+          "id": "eqp_warlords_battlegear",
+          "name": "軍閥雙態戰甲",
+          "slot_type": "equipment",
+          "stat_bonuses": {
+            "atk": 6.0,
+            "def": 6.0,
+            "max_hp": 0.0
+          },
+          "heal_amount": 0.0,
+          "price": 15,
+          "tier": 2,
+          "tier_rand": 0.2210730049070315,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [
+            "atk",
+            "def"
+          ],
+          "active_toggle_mode": "atk",
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        },
+        {
+          "id": "eqp_verdant_bulwark",
+          "name": "翡翠生命壁壘",
+          "slot_type": "equipment",
+          "stat_bonuses": {
+            "atk": 0.0,
+            "def": 6.0,
+            "max_hp": 12.0
+          },
+          "heal_amount": 0.0,
+          "price": 22,
+          "tier": 3,
+          "tier_rand": 0.31342946593254123,
+          "affixes": {
+            "thorns": {
+              "mode": "tier_flat",
+              "reflect_damage": 9.0,
+              "probability": 0.30000000000000004
+            }
+          },
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        }
+      ],
+      "consumables": [
+        {
+          "id": "con_crimson_dew",
+          "name": "緋紅治癒露水",
+          "slot_type": "consumable",
+          "stat_bonuses": {},
+          "heal_amount": 10.0,
+          "price": 13,
+          "tier": 2,
+          "tier_rand": 0.1777081797607425,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        },
+        {
+          "id": "con_berserkers_draught",
+          "name": "狂戰士烈酒",
+          "slot_type": "consumable",
+          "stat_bonuses": {},
+          "heal_amount": 0.0,
+          "price": 30,
+          "tier": 4,
+          "tier_rand": 0.0,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": true,
+          "effect_type": "berserk_stance",
+          "effect_params": {
+            "atk_multiplier": 2.0,
+            "override_def": 0.0,
+            "hp_cost": 10.0,
+            "min_required_hp_exclusive": 10.0,
+            "duration": 1
+          },
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        }
+      ]
+    },
+    "current_map": null,
+    "run_log": [
+      "在第 1 層擊敗了 2 隻地城潛行者、1 隻鐵背重甲蟲，獲得 $8 金幣。",
+      "在第 1 層完成了金幣奇遇，獲得 $8。",
+      "在第 1 層擊敗了 1 隻地城潛行者、1 隻苔蘚蹣跚怪，獲得 $10 金幣。",
+      "在第 1 層完成了金幣奇遇，獲得 $8。",
+      "在第 1 層擊敗了 1 隻攻城重錘手，獲得 $7 金幣。",
+      "在第 1 層擊敗了 2 隻鐵背重甲蟲、1 隻地城潛行者，獲得 $6 金幣。",
+      "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+      "在第 1 層擊敗了 1 隻地城潛行者，獲得 $7 金幣。",
+      "在第 1 層靜謐靈泉休整，恢復了 2 生命。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻地城潛行者，獲得 $5 金幣。",
+      "在第 1 層擊敗了 猩紅鏡魔・桑吉斯，獲得 $15 金幣。",
+      "在第 2 層擊敗了 2 隻苔蘚蹣跚怪，獲得 $15 金幣。",
+      "在第 2 層完成了金幣奇遇，獲得 $0。",
+      "在第 2 層擊敗了 1 隻鐵背重甲蟲、1 隻攻城重錘手，獲得 $13 金幣。",
+      "在第 2 層擊敗了 1 隻攻城重錘手、1 隻地城潛行者，獲得 $11 金幣。",
+      "在第 2 層擊敗了 1 隻鐵背重甲蟲、1 隻攻城重錘手，獲得 $14 金幣。",
+      "在第 2 層擊敗了 鏡棘君王・薇絲佩拉，獲得 $30 金幣。",
+      "在第 3 層完成了金幣奇遇，獲得 $6。",
+      "在第 3 層完成了金幣奇遇，獲得 $6。",
+      "在第 3 層擊敗了 神盾巨像・奧瑞利烏斯，獲得 $45 金幣。"
+    ],
+    "recent_memory": [
+      "Gold Q: 白天你能看見它，晚上卻看不見它，陪你走路卻從不靠近，這是什麼？ | A: shadow -> $6",
+      "Gold Q: 遇到可疑寶箱，最安全的測試方式是先用什麼做測試？ | A: observe twice -> $6",
+      "在第 3 層擊敗了 神盾巨像・奧瑞利烏斯，獲得 $45 金幣。"
+    ]
+  }
+}

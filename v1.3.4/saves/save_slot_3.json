@@ -1,0 +1,567 @@
+{
+  "active_language": "zh",
+  "run_status": "IN_PROGRESS",
+  "current_level": 3,
+  "room_multi": 6.45,
+  "curr_coord": [
+    0,
+    3
+  ],
+  "last_room_type": "gold_event",
+  "used_boss_ids": [
+    "boss_crimson_mirror",
+    "boss_mirrorthorn_sovereign"
+  ],
+  "completed_floors_explored": 28,
+  "encounter_correct_count": 6,
+  "easter_egg_run": false,
+  "player": {
+    "hp": 37.0,
+    "base_max_hp": 40.0,
+    "max_hp": 49.0,
+    "base_atk": 3.0,
+    "base_def": 0.0,
+    "gold": 55,
+    "weapons": [
+      {
+        "id": "wpn_ironclad_greataxe",
+        "name": "重鐵破甲巨斧",
+        "slot_type": "weapon",
+        "stat_bonuses": {
+          "atk": 8.0,
+          "def": -1.0,
+          "max_hp": 0.0
+        },
+        "heal_amount": 0.0,
+        "price": 15,
+        "tier": 2,
+        "tier_rand": 0.4904228787867325,
+        "affixes": {},
+        "min_hp_after_equip": null,
+        "in_fight_only": false,
+        "effect_type": "instant_heal",
+        "effect_params": {},
+        "toggleable_modes": [],
+        "active_toggle_mode": null,
+        "secret_toggle": null,
+        "secret_toggled_done": false,
+        "def_multiplier": null
+      }
+    ],
+    "equipments": [
+      {
+        "id": "eqp_bloodforged_carapace",
+        "name": "血鑄重甲",
+        "slot_type": "equipment",
+        "stat_bonuses": {
+          "atk": 0.0,
+          "def": 8.0,
+          "max_hp": -3.0
+        },
+        "heal_amount": 0.0,
+        "price": 12,
+        "tier": 2,
+        "tier_rand": 0.40137644129400574,
+        "affixes": {},
+        "min_hp_after_equip": 5.0,
+        "in_fight_only": false,
+        "effect_type": "instant_heal",
+        "effect_params": {},
+        "toggleable_modes": [],
+        "active_toggle_mode": null,
+        "secret_toggle": null,
+        "secret_toggled_done": false,
+        "def_multiplier": null
+      },
+      {
+        "id": "eqp_warlords_battlegear",
+        "name": "軍閥雙態戰甲",
+        "slot_type": "equipment",
+        "stat_bonuses": {
+          "atk": 6.0,
+          "def": 6.0,
+          "max_hp": 0.0
+        },
+        "heal_amount": 0.0,
+        "price": 15,
+        "tier": 2,
+        "tier_rand": 0.2210730049070315,
+        "affixes": {},
+        "min_hp_after_equip": null,
+        "in_fight_only": false,
+        "effect_type": "instant_heal",
+        "effect_params": {},
+        "toggleable_modes": [
+          "atk",
+          "def"
+        ],
+        "active_toggle_mode": "atk",
+        "secret_toggle": null,
+        "secret_toggled_done": false,
+        "def_multiplier": null
+      },
+      {
+        "id": "eqp_verdant_bulwark",
+        "name": "翡翠生命壁壘",
+        "slot_type": "equipment",
+        "stat_bonuses": {
+          "atk": 0.0,
+          "def": 6.0,
+          "max_hp": 12.0
+        },
+        "heal_amount": 0.0,
+        "price": 22,
+        "tier": 3,
+        "tier_rand": 0.31342946593254123,
+        "affixes": {
+          "thorns": {
+            "mode": "tier_flat",
+            "reflect_damage": 9.0,
+            "probability": 0.30000000000000004
+          }
+        },
+        "min_hp_after_equip": null,
+        "in_fight_only": false,
+        "effect_type": "instant_heal",
+        "effect_params": {},
+        "toggleable_modes": [],
+        "active_toggle_mode": null,
+        "secret_toggle": null,
+        "secret_toggled_done": false,
+        "def_multiplier": null
+      }
+    ],
+    "consumables": [
+      {
+        "id": "con_crimson_dew",
+        "name": "緋紅治癒露水",
+        "slot_type": "consumable",
+        "stat_bonuses": {},
+        "heal_amount": 10.0,
+        "price": 13,
+        "tier": 2,
+        "tier_rand": 0.1777081797607425,
+        "affixes": {},
+        "min_hp_after_equip": null,
+        "in_fight_only": false,
+        "effect_type": "instant_heal",
+        "effect_params": {},
+        "toggleable_modes": [],
+        "active_toggle_mode": null,
+        "secret_toggle": null,
+        "secret_toggled_done": false,
+        "def_multiplier": null
+      },
+      {
+        "id": "con_berserkers_draught",
+        "name": "狂戰士烈酒",
+        "slot_type": "consumable",
+        "stat_bonuses": {},
+        "heal_amount": 0.0,
+        "price": 30,
+        "tier": 4,
+        "tier_rand": 0.0,
+        "affixes": {},
+        "min_hp_after_equip": null,
+        "in_fight_only": true,
+        "effect_type": "berserk_stance",
+        "effect_params": {
+          "atk_multiplier": 2.0,
+          "override_def": 0.0,
+          "hp_cost": 10.0,
+          "min_required_hp_exclusive": 10.0,
+          "duration": 1
+        },
+        "toggleable_modes": [],
+        "active_toggle_mode": null,
+        "secret_toggle": null,
+        "secret_toggled_done": false,
+        "def_multiplier": null
+      }
+    ]
+  },
+  "current_map": {
+    "level_num": 3,
+    "start_coord": [
+      2,
+      2
+    ],
+    "boss_coord": [
+      0,
+      4
+    ],
+    "rooms": [
+      {
+        "coord": [
+          2,
+          2
+        ],
+        "room_type": "start",
+        "explored": true,
+        "resolved": true
+      },
+      {
+        "coord": [
+          0,
+          4
+        ],
+        "room_type": "boss",
+        "explored": true,
+        "resolved": false
+      },
+      {
+        "coord": [
+          2,
+          4
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          1,
+          2
+        ],
+        "room_type": "gold_event",
+        "explored": true,
+        "resolved": true
+      },
+      {
+        "coord": [
+          2,
+          1
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          3,
+          4
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          3,
+          1
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          1,
+          1
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          0,
+          3
+        ],
+        "room_type": "gold_event",
+        "explored": true,
+        "resolved": true
+      },
+      {
+        "coord": [
+          2,
+          0
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          1,
+          4
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          3,
+          0
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          2,
+          3
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          0,
+          2
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          3,
+          3
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          3,
+          2
+        ],
+        "room_type": "unassigned",
+        "explored": false,
+        "resolved": false
+      },
+      {
+        "coord": [
+          1,
+          3
+        ],
+        "room_type": "shop",
+        "explored": true,
+        "resolved": true
+      }
+    ],
+    "edges": [
+      [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    ]
+  },
+  "run_log": [
+    "在第 1 層擊敗了 2 隻地城潛行者、1 隻鐵背重甲蟲，獲得 $8 金幣。",
+    "在第 1 層完成了金幣奇遇，獲得 $8。",
+    "在第 1 層擊敗了 1 隻地城潛行者、1 隻苔蘚蹣跚怪，獲得 $10 金幣。",
+    "在第 1 層完成了金幣奇遇，獲得 $8。",
+    "在第 1 層擊敗了 1 隻攻城重錘手，獲得 $7 金幣。",
+    "在第 1 層擊敗了 2 隻鐵背重甲蟲、1 隻地城潛行者，獲得 $6 金幣。",
+    "在第 1 層靜謐靈泉休整，恢復了 1 生命。",
+    "在第 1 層擊敗了 1 隻地城潛行者，獲得 $7 金幣。",
+    "在第 1 層靜謐靈泉休整，恢復了 2 生命。",
+    "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻地城潛行者，獲得 $5 金幣。",
+    "在第 1 層擊敗了 猩紅鏡魔・桑吉斯，獲得 $15 金幣。",
+    "在第 2 層擊敗了 2 隻苔蘚蹣跚怪，獲得 $15 金幣。",
+    "在第 2 層完成了金幣奇遇，獲得 $0。",
+    "在第 2 層擊敗了 1 隻鐵背重甲蟲、1 隻攻城重錘手，獲得 $13 金幣。",
+    "在第 2 層擊敗了 1 隻攻城重錘手、1 隻地城潛行者，獲得 $11 金幣。",
+    "在第 2 層擊敗了 1 隻鐵背重甲蟲、1 隻攻城重錘手，獲得 $14 金幣。",
+    "在第 2 層擊敗了 鏡棘君王・薇絲佩拉，獲得 $30 金幣。",
+    "在第 3 層完成了金幣奇遇，獲得 $6。",
+    "在第 3 層完成了金幣奇遇，獲得 $6。"
+  ],
+  "recent_memory": [
+    "在第 2 層擊敗了 鏡棘君王・薇絲佩拉，獲得 $30 金幣。",
+    "Gold Q: 白天你能看見它，晚上卻看不見它，陪你走路卻從不靠近，這是什麼？ | A: shadow -> $6",
+    "Gold Q: 遇到可疑寶箱，最安全的測試方式是先用什麼做測試？ | A: observe twice -> $6"
+  ]
+}

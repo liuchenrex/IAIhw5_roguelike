@@ -1,0 +1,1334 @@
+{
+  "version": "1.3.4",
+  "game_settings": {
+    "active_language": "en",
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "llm_enabled": true,
+    "color_enabled": true,
+    "llm_provider": "openai",
+    "prompts_file": "prompts.json",
+    "models": {
+      "narrator_dm": "gpt-5-nano-2025-08-07",
+      "rule_judge": "gpt-5-nano-2025-08-07",
+      "bard_reviewer": "gpt-5-nano-2025-08-07"
+    },
+    "temperatures": {
+      "narrator_dm": 1.0,
+      "rule_judge": 1.0,
+      "bard_reviewer": 1.0
+    },
+    "llm_max_retries": 2,
+    "memory_keep_recent": 3
+  },
+  "save_system": {
+    "num_slots": 3,
+    "save_dir": "saves"
+  },
+  "achievements_system": {
+    "enabled": true,
+    "file_path": "achievements.json"
+  },
+  "finished_runs_system": {
+    "enabled": true,
+    "archive_dir": "finished_runs",
+    "file_prefix": "run_record",
+    "save_json": true,
+    "save_txt": true
+  },
+  "achievements_catalog": [
+    {
+      "id": "ach_gold_100",
+      "tier": "easy",
+      "hidden": false,
+      "name": "Goblin's VIP",
+      "name_zh": "地精黑市大金主",
+      "description": "Hold 100 or more Gold at once during a run.",
+      "description_zh": "單局持有金幣達到 $100 或以上。"
+    },
+    {
+      "id": "ach_quiz_5",
+      "tier": "easy",
+      "hidden": false,
+      "name": "Teacher's Pet",
+      "name_zh": "地下城全勤獎",
+      "description": "Answer 5 or more Gold/Heal Encounter questions correctly in a single run.",
+      "description_zh": "在同一趟冒險中，金幣／治癒奇遇答對（獲得獎勵）累計達 5 次或以上。"
+    },
+    {
+      "id": "ach_atk_40",
+      "tier": "easy",
+      "hidden": false,
+      "name": "Who Needs Defense?",
+      "name_zh": "一拳超人體驗卡",
+      "description": "Reach 40 or more ATK (including temporary consumable buffs).",
+      "description_zh": "角色攻擊力達到 40 或以上（包含使用消耗品後的臨時增益）。"
+    },
+    {
+      "id": "ach_double_affix",
+      "tier": "easy",
+      "hidden": false,
+      "name": "Double the Fun",
+      "name_zh": "買一送一雙詞綴",
+      "description": "Acquire a weapon or equipment with 2 attributes.",
+      "description_zh": "獲得一件同時擁有 2 個詞綴的武器或防具。"
+    },
+    {
+      "id": "ach_all_8_bosses",
+      "tier": "easy",
+      "hidden": false,
+      "name": "Boss Collector",
+      "name_zh": "全首領制霸圖鑑",
+      "description": "Defeat all 8 regular Boss encounters across your runs.",
+      "description_zh": "跨跑局累計擊敗常規首領池中的全部 8 組首領。"
+    },
+    {
+      "id": "ach_win_50_rooms",
+      "tier": "easy",
+      "hidden": false,
+      "name": "Are We There Yet?",
+      "name_zh": "地城觀光客",
+      "description": "Win a run with 50 or more explored rooms.",
+      "description_zh": "在探索了 50 間或以上房間的情況下通關。"
+    },
+    {
+      "id": "ach_win_30_rooms",
+      "tier": "mid",
+      "hidden": false,
+      "name": "Speedrunner",
+      "name_zh": "速通玩家不逛街",
+      "description": "Win a run with 30 or fewer explored rooms.",
+      "description_zh": "在探索了 30 間或以下房間的情況下通關。"
+    },
+    {
+      "id": "ach_15_rounds",
+      "tier": "mid",
+      "hidden": false,
+      "name": "Are You Two Done Yet?",
+      "name_zh": "世紀末持久戰",
+      "description": "Reach Round 15 or higher in a normal or boss fight.",
+      "description_zh": "在單場普通戰鬥或首領戰中打到第 15 回合或以上。"
+    },
+    {
+      "id": "ach_mob_passive_kill",
+      "tier": "mid",
+      "hidden": false,
+      "name": "Stop Hitting Yourself",
+      "name_zh": "別怪我自己撞上來的",
+      "description": "Win a normal fight where the final blow is dealt by Ignite or Thorns.",
+      "description_zh": "在普通戰鬥中，由「點燃」或「荊棘」造成最後一擊並獲勝。"
+    },
+    {
+      "id": "ach_die_to_1hp",
+      "tier": "mid",
+      "hidden": false,
+      "name": "So Close, Yet So Far",
+      "name_zh": "就差那一滴血！",
+      "description": "Be defeated by a monster or boss whose remaining HP is exactly 1.",
+      "description_zh": "陣亡時，擊敗你的魔物或首領剛好只剩下 1 滴生命值。"
+    },
+    {
+      "id": "ach_egg_weapon_toggle",
+      "tier": "easter_egg",
+      "hidden": true,
+      "name": "Oops, Wrong Button",
+      "name_zh": "手賤按錯鍵",
+      "description": "Toggle the secret stance of the Dawnbreaker Claymore.",
+      "description_zh": "按下 [T] 觸發了「破曉聖裁重劍」的隱藏異變。"
+    },
+    {
+      "id": "ach_egg_equip_discard",
+      "tier": "easter_egg",
+      "hidden": true,
+      "name": "Finally Took It Off",
+      "name_zh": "終於把這破布脫了",
+      "description": "Get rid of the Astral Veil after equipping it.",
+      "description_zh": "在裝備「星界幻影薄紗」後成功將其丟棄擺脫。"
+    },
+    {
+      "id": "ach_egg_consumable_die",
+      "tier": "easter_egg",
+      "hidden": true,
+      "name": "Tastes Like Regret",
+      "name_zh": "這藥水有毒啊！",
+      "description": "Drink the Elixir of Ascension and die directly from its effect.",
+      "description_zh": "飲用「飛昇蛻變靈藥」並直接因此陣亡。"
+    },
+    {
+      "id": "ach_egg_boss_win",
+      "tier": "easter_egg",
+      "hidden": true,
+      "name": "Wait, That Actually Worked?!",
+      "name_zh": "不是吧這也能過？！",
+      "description": "Defeat Nihilus, the Paradox Sovereign inside the Paradox Rift.",
+      "description_zh": "在悖論裂隙中成功擊敗「悖論君王・尼希魯斯」。"
+    }
+  ],
+  "glossary": {
+    "en": {
+      "hp": "HP",
+      "max_hp": "Max HP",
+      "atk": "ATK",
+      "def": "DEF",
+      "gold": "Gold",
+      "weapon_slot": "Weapon Slot",
+      "equipment_slot": "Equipment Slot",
+      "consumable_slot": "Consumable Slot",
+      "empty": "Empty",
+      "discard_prompt": "Slots are full! Choose an item to discard (or 0 to abandon the new item):",
+      "room_unknown": "?",
+      "room_explored": ".",
+      "room_start": "S",
+      "room_boss": "B",
+      "slot_labels": {
+        "weapon": "Weapon",
+        "equipment": "Equipment",
+        "consumable": "Consumable"
+      },
+      "room_type_names": {
+        "start": "Starting Chamber",
+        "boss": "Boss Chamber",
+        "normal_fight": "Monster Lair (Normal Fight)",
+        "shop": "Goblin Shop",
+        "gold_event": "Mysterious Shrine (Gold Encounter)",
+        "heal_event": "Tranquil Fountain (Heal Encounter)",
+        "nothing": "Empty Corridor"
+      },
+      "ui": {
+        "welcome_banner": "WELCOME TO THE ROGUELIKE DUNGEON",
+        "api_setup_title": "--- OPENAI API KEY SETUP ---",
+        "api_setup_prompt": "Enter your OpenAI API Key for this session (not saved in code or files).",
+        "api_input_label": "OpenAI API Key: ",
+        "api_accepted": "API Key accepted for this session.",
+        "api_empty": "API Key cannot be empty. Please try again.",
+        "llm_disabled": "LLM mode is disabled (llm_enabled=false). Using local random range fallback.",
+        "openai_missing": "'openai' package is not installed; falling back to local random range.",
+        "save_slots_title": "--- SAVE SLOTS ---",
+        "slot_label": "Slot",
+        "slot_empty": "(Empty)",
+        "save_success": "Game stats successfully saved to Slot {slot}!",
+        "startup_options": "Options: [{slots}] Load Save Slot  |  [{new}] Start New Game  |  [{ach}] Achievements",
+        "select_option": "Select option: ",
+        "new_game_msg": "Starting a brand new adventure!",
+        "paradox_enter": "[???] Reality fractures around you... You are pulled into the Paradox Rift!",
+        "slot_empty_warn": "That slot is empty! Choose another or press [N].",
+        "slot_loaded": "Loaded Slot {slot}!",
+        "ended_run_note": "Note: This saved run already ended with status '{status}'.",
+        "ended_run_restart": "Starting a new run while keeping your loaded stats...",
+        "invalid_option": "Invalid option.",
+        "invalid_choice": "Invalid choice.",
+        "invalid_input": "Invalid input. Try again.",
+        "invalid_yn": "Invalid input. Enter Y or N.",
+        "hero_status": "HERO STATUS",
+        "level_map": "--- LEVEL {level} MAP ---",
+        "map_legend": "Legend: {you}=You, {start}=Start, {boss}=Boss, {unknown}=Unknown, {explored}=Explored",
+        "available_moves": "Available Moves:",
+        "other_commands": "Other Commands: [{u}] Use Consumable{toggle}  |  [{v}] Save  |  [{q}] Quit Game",
+        "toggle_gear_opt": "  |  [{t}] Toggle Gear",
+        "enter_command": "Enter command: ",
+        "no_corridor": "No corridor in that direction!",
+        "entered_room": "You entered: {room}",
+        "shop_closed": "The shop is closed and locked. Nothing to do here.",
+        "room_cleared": "This room has already been cleared.",
+        "level_cleared": "=== LEVEL {level} CLEARED! ===",
+        "ending_session": "Ending current session...",
+        "goodbye": "Goodbye, adventurer!",
+        "save_progress_title": "Save Game Progress",
+        "save_exit_title": "Save Current Stats Before Exiting",
+        "do_not_save": "Do not save",
+        "choose_save_slot": "Choose a save slot (1-{num}, or 0): ",
+        "skipped_saving": "Skipped saving.",
+        "shop_greeting": "'Got coin? Take a look before you leave—no coming back!'",
+        "your_gold": "Your Gold:",
+        "sold_out_all": "(Sold out!)",
+        "sold_out_tag": "[SOLD OUT]",
+        "price_label": "Price:",
+        "leave_shop": "Leave Shop (Locks door behind you)",
+        "buy_prompt": "Buy which item? ",
+        "left_shop": "You leave the shop.",
+        "already_sold_out": "That item is already sold out!",
+        "purchased_item": "Purchased {item} for {price}!",
+        "not_enough_gold": "Not enough Gold!",
+        "acquired": "Acquired:",
+        "new_item": "New Item:",
+        "current_label": "Current",
+        "discard_word": "Discard",
+        "abandon_word": "Abandon",
+        "select_choice": "Select choice:",
+        "use_instead_abandon": "Use {item} instantly instead of abandoning? [Y/N]:",
+        "use_instead_discard": "Use {item} instantly instead of discarding? [Y/N]:",
+        "left_behind": "You left {item} behind.",
+        "took_into_slot": "Took {item} into your {slot}!",
+        "discarded_and_took": "Discarded {old} and equipped/took {new}!",
+        "no_consumables": "You have no consumables!",
+        "choose_consumable": "Choose a consumable to use (0 to cancel):",
+        "unavailable_now": "[Unavailable now]",
+        "select_prompt": "Select: ",
+        "no_toggle_gear": "You have no stance-toggleable gear equipped!",
+        "toggle_avail_single": "Toggle available for {item}.",
+        "toggle_confirm": "Toggle now? [Y/N]: ",
+        "cancelled": "Cancelled.",
+        "toggle_avail_multi": "Toggle available! Choose gear to toggle (0 to cancel):",
+        "toggle_available_tag": "(Toggle available)",
+        "gear_shifted": "{item} shifted!",
+        "stance_toggled_msg": "{item} switched to {mode}!",
+        "round_header": "--- ROUND {round} ---",
+        "twin_boss_encounter": "TWIN BOSS ENCOUNTER:",
+        "boss_encounter": "BOSS ENCOUNTER:",
+        "blocks_exit": "blocks the exit!",
+        "twin_blocks_exit": "block the exit!",
+        "ability_label": "Ability:",
+        "ambush": "AMBUSH!",
+        "monsters_appear": "{count} monster(s) appear!",
+        "combat_actions": "Actions: [{targets}] Attack Target  |  [{u}] Use Consumable{toggle}",
+        "choose_action": "Choose action: ",
+        "you_strike": "You strike {target} to {dmg}!",
+        "hp_left": "({hp} HP left)",
+        "enemy_attacks": "{enemy} attacks you to {dmg}!",
+        "charging_skip": "{enemy} is charging up and skips attacking this round!",
+        "doomsday_tick": "{enemy} ticks ominously toward Round {round}...",
+        "victory_gold": "*** VICTORY! You looted ${gold} Gold! ***",
+        "enemy_dropped": "The enemy dropped an item:",
+        "gold_encounter": "GOLD ENCOUNTER:",
+        "heal_encounter": "HEAL ENCOUNTER:",
+        "question_label": "Question:",
+        "your_answer": "Your answer: ",
+        "type_answer_warn": "Please type an answer before pressing Enter.",
+        "earned_gold": "You earned {reward}! (Total: {total})",
+        "restored_hp": "Restored {healed} (HP: {old} -> {new}).",
+        "game_won": "CONGRATULATIONS! YOU CONQUERED ALL LEVELS!",
+        "game_lost": "GAME OVER! YOU FELL IN THE DUNGEON...",
+        "bard_header": "[BARD'S CHRONICLE]:",
+        "play_again_prompt": "Play again? [Y/N]: ",
+        "ach_list_title": "=== ACHIEVEMENTS ({unlocked}/{total}) ===",
+        "ach_unlocked_tag": "[UNLOCKED]",
+        "ach_locked_tag": "[LOCKED]",
+        "ach_secret_code_unlocked": "Secret Code Unlocked (enter at main menu): {code}",
+        "ach_press_enter": "Press Enter to return to main menu...",
+        "ach_run_unlocked_header": "[ACHIEVEMENTS UNLOCKED THIS RUN]:"
+      }
+    },
+    "zh": {
+      "hp": "生命值",
+      "max_hp": "最大生命值",
+      "atk": "攻擊力",
+      "def": "防禦力",
+      "gold": "金幣",
+      "weapon_slot": "武器欄位",
+      "equipment_slot": "防具欄位",
+      "consumable_slot": "消耗品欄位",
+      "empty": "空",
+      "discard_prompt": "欄位已滿！請選擇要丟棄的物品（或輸入 0 放棄新物品）：",
+      "room_unknown": "?",
+      "room_explored": ".",
+      "room_start": "起",
+      "room_boss": "王",
+      "slot_labels": {
+        "weapon": "武器",
+        "equipment": "防具",
+        "consumable": "消耗品"
+      },
+      "room_type_names": {
+        "start": "起始密室",
+        "boss": "首領殿堂",
+        "normal_fight": "魔物巢穴（普通戰鬥）",
+        "shop": "地精黑市",
+        "gold_event": "神秘祭壇（金幣奇遇）",
+        "heal_event": "靜謐靈泉（治癒奇遇）",
+        "nothing": "空蕩迴廊"
+      },
+      "ui": {
+        "welcome_banner": "歡迎來到地下城 Roguelike 冒險",
+        "api_setup_title": "--- OPENAI API 金鑰設定 ---",
+        "api_setup_prompt": "請輸入本次遊玩的 OpenAI API Key（僅暫存於記憶體，不會寫入任何檔案）。",
+        "api_input_label": "OpenAI API Key：",
+        "api_accepted": "API Key 已驗證並啟用。",
+        "api_empty": "API Key 不可為空，請重新輸入。",
+        "llm_disabled": "LLM 模式已停用（llm_enabled=false），將改用本地隨機數值機制。",
+        "openai_missing": "未安裝 'openai' 套件，將自動降級為本地隨機數值機制。",
+        "save_slots_title": "--- 冒險存檔槽位 ---",
+        "slot_label": "存檔",
+        "slot_empty": "（空）",
+        "save_success": "已成功將目前狀態儲存至存檔 {slot}！",
+        "startup_options": "請選擇：[{slots}] 讀取存檔  |  [{new}] 開啟新冒險  |  [{ach}] 成就一覽",
+        "select_option": "請輸入選項：",
+        "new_game_msg": "正在開啟全新的地下城冒險！",
+        "paradox_enter": "[???] 周遭現實驟然碎裂……你被捲入了「悖論裂隙」！",
+        "slot_empty_warn": "該存檔槽位是空的！請選擇其他存檔或輸入 [N] 開啟新局。",
+        "slot_loaded": "已成功讀取存檔 {slot}！",
+        "ended_run_note": "提示：此存檔的冒險已以「{status}」狀態結束。",
+        "ended_run_restart": "將保留你讀取的角色能力值，重新展開一趟新冒險……",
+        "invalid_option": "無效的選項，請重新輸入。",
+        "invalid_choice": "無效的選擇，請重新輸入。",
+        "invalid_input": "輸入無效，請再試一次。",
+        "invalid_yn": "輸入無效，請輸入 Y 或 N。",
+        "hero_status": "勇者狀態",
+        "level_map": "--- 第 {level} 層地圖 ---",
+        "map_legend": "圖例：{you}=你，{start}=起點，{boss}=首領，{unknown}=未知房間，{explored}=已探索",
+        "available_moves": "可移動方向：",
+        "other_commands": "其他指令：[{u}] 使用消耗品{toggle}  |  [{v}] 儲存進度  |  [{q}] 離開遊戲",
+        "toggle_gear_opt": "  |  [{t}] 切換裝備姿態",
+        "enter_command": "請輸入指令：",
+        "no_corridor": "該方向沒有相連的通道！",
+        "entered_room": "你踏入了：{room}",
+        "shop_closed": "地精商店已經打烊上鎖，這裡沒有東西了。",
+        "room_cleared": "這間房間已經清理完畢。",
+        "level_cleared": "=== 第 {level} 層通關！ ===",
+        "ending_session": "正在結束本次冒險……",
+        "goodbye": "再會了，勇敢的冒險者！",
+        "save_progress_title": "儲存目前冒險進度",
+        "save_exit_title": "離開前儲存目前狀態",
+        "do_not_save": "不儲存",
+        "choose_save_slot": "請選擇存檔槽位（1-{num}，或輸入 0 取消）：",
+        "skipped_saving": "已略過儲存。",
+        "shop_greeting": "「帶夠金幣了嗎？離開這扇門就別想再回來囉！」",
+        "your_gold": "持有金幣：",
+        "sold_out_all": "（已全數售罄！）",
+        "sold_out_tag": "【已售罄】",
+        "price_label": "售價：",
+        "leave_shop": "離開商店（門鎖將隨即反鎖）",
+        "buy_prompt": "要購買哪一件商品？",
+        "left_shop": "你轉身離開了商店。",
+        "already_sold_out": "這件商品已經賣光了！",
+        "purchased_item": "花費 {price} 購得了「{item}」！",
+        "not_enough_gold": "金幣不足！",
+        "acquired": "獲得：",
+        "new_item": "新物品：",
+        "current_label": "目前",
+        "discard_word": "丟棄",
+        "abandon_word": "放棄",
+        "select_choice": "請選擇編號：",
+        "use_instead_abandon": "要在放棄前直接使用「{item}」嗎？[Y/N]：",
+        "use_instead_discard": "要在丟棄前直接使用「{item}」嗎？[Y/N]：",
+        "left_behind": "你將 {item} 留在了原地。",
+        "took_into_slot": "已將 {item} 收入你的{slot}！",
+        "discarded_and_took": "丟棄了「{old}」，並裝備／收下了「{new}」！",
+        "no_consumables": "你身上沒有任何消耗品！",
+        "choose_consumable": "請選擇要使用的消耗品（輸入 0 取消）：",
+        "unavailable_now": "【目前無法使用】",
+        "select_prompt": "請選擇：",
+        "no_toggle_gear": "你目前沒有裝備可切換姿態的道具！",
+        "toggle_avail_single": "「{item}」可進行切換。",
+        "toggle_confirm": "確定要現在切換嗎？[Y/N]：",
+        "cancelled": "已取消。",
+        "toggle_avail_multi": "偵測到可切換裝備！請選擇要切換的項目（輸入 0 取消）：",
+        "toggle_available_tag": "（可切換）",
+        "gear_shifted": "「{item}」發生了異變！",
+        "stance_toggled_msg": "「{item}」已切換為 {mode}！",
+        "round_header": "--- 第 {round} 回合 ---",
+        "twin_boss_encounter": "雙生首領遭遇戰：",
+        "boss_encounter": "首領遭遇戰：",
+        "blocks_exit": "擋住了通往下一層的出口！",
+        "twin_blocks_exit": "聯手封鎖了通往下一層的出口！",
+        "ability_label": "首領特性：",
+        "ambush": "遭遇伏擊！",
+        "monsters_appear": "前方出現了 {count} 隻魔物！",
+        "combat_actions": "戰鬥行動：[{targets}] 攻擊目標  |  [{u}] 使用消耗品{toggle}",
+        "choose_action": "請選擇行動：",
+        "you_strike": "你揮擊「{target}」，{dmg}！",
+        "hp_left": "（剩餘 {hp} 生命值）",
+        "enemy_attacks": "「{enemy}」向你發動攻擊，{dmg}！",
+        "charging_skip": "「{enemy}」正在蓄力重擊，本回合暫停攻擊！",
+        "doomsday_tick": "「{enemy}」的鐘擺發出不祥滴答聲，逼近第 {round} 回合……",
+        "victory_gold": "*** 戰鬥勝利！你搜刮了 ${gold} 金幣！ ***",
+        "enemy_dropped": "敵人掉落了一件戰利品：",
+        "gold_encounter": "金幣奇遇：",
+        "heal_encounter": "治癒奇遇：",
+        "question_label": "試煉問題：",
+        "your_answer": "你的回答：",
+        "type_answer_warn": "請先輸入回答再按下 Enter。",
+        "earned_gold": "你獲得了 {reward}！（目前總計：{total}）",
+        "restored_hp": "恢復了 {healed}（生命值：{old} -> {new}）。",
+        "game_won": "恭喜通關！你征服了整座地下城！",
+        "game_lost": "冒險終結！你倒在了地下城深處……",
+        "bard_header": "【吟遊詩人編年史】：",
+        "play_again_prompt": "要再玩一次嗎？[Y/N]：",
+        "ach_list_title": "=== 成就一覽 ({unlocked}/{total}) ===",
+        "ach_unlocked_tag": "【已解鎖】",
+        "ach_locked_tag": "【未解鎖】",
+        "ach_secret_code_unlocked": "已解鎖隱藏暗號（於開局主選單直接輸入）：{code}",
+        "ach_press_enter": "按 Enter 返回主選單……",
+        "ach_run_unlocked_header": "【本局新解鎖成就】："
+      }
+    }
+  },
+  "game_progression": {
+    "total_levels": 3,
+    "advance_condition": "defeat_level_boss"
+  },
+  "map_generation": {
+    "grid_rows": 5,
+    "grid_cols": 5,
+    "min_connected_rooms": 15,
+    "max_connected_rooms": 20,
+    "connectivity_mode": "4_directional",
+    "extra_connection_chance": 0.2,
+    "room_assignment_mode": "markov_dynamic",
+    "exploration_rules": {
+      "initially_hidden": true,
+      "reveal_start_and_boss_initially": true,
+      "reveal_on_enter": true,
+      "irreversible_exploration": true,
+      "allow_backtracking_explored": true,
+      "lock_room_until_resolved": [
+        "normal_fight",
+        "boss",
+        "shop",
+        "gold_event",
+        "heal_event"
+      ]
+    },
+    "markov_transitions": {
+      "start": {
+        "normal_fight": 0.6,
+        "shop": 0.15,
+        "heal_event": 0.05,
+        "gold_event": 0.15,
+        "nothing": 0.05
+      },
+      "normal_fight": {
+        "normal_fight": 0.35,
+        "shop": 0.35,
+        "heal_event": 0.15,
+        "gold_event": 0.1,
+        "nothing": 0.05
+      },
+      "shop": {
+        "normal_fight": 0.65,
+        "shop": 0.05,
+        "heal_event": 0.1,
+        "gold_event": 0.1,
+        "nothing": 0.1
+      },
+      "heal_event": {
+        "normal_fight": 0.6,
+        "shop": 0.2,
+        "heal_event": 0.0,
+        "gold_event": 0.15,
+        "nothing": 0.05
+      },
+      "gold_event": {
+        "normal_fight": 0.4,
+        "shop": 0.45,
+        "heal_event": 0.05,
+        "gold_event": 0.0,
+        "nothing": 0.1
+      },
+      "nothing": {
+        "normal_fight": 0.55,
+        "shop": 0.25,
+        "heal_event": 0.1,
+        "gold_event": 0.1,
+        "nothing": 0.0
+      }
+    },
+    "random_room_pool": {
+      "normal_fight": {
+        "weight": 0.45
+      },
+      "shop": {
+        "weight": 0.4
+      },
+      "heal_event": {
+        "weight": 0.05
+      },
+      "gold_event": {
+        "weight": 0.05
+      },
+      "nothing": {
+        "weight": 0.05
+      }
+    }
+  },
+  "room_mechanics": {
+    "gold_event": {
+      "llm_judged": true,
+      "min_gold_reward": 5,
+      "max_gold_reward": 15
+    },
+    "heal_event": {
+      "llm_judged": true,
+      "min_heal_pct": 0.05,
+      "max_heal_pct": 0.15
+    },
+    "shop": {
+      "items_offered": 5,
+      "easter_egg_chance": 0.01,
+      "class_weights": {
+        "weapons": 1,
+        "equipments": 1,
+        "consumables": 1
+      },
+      "tier_scaling": {
+        "min_tier": 1,
+        "rand_min": 0.1,
+        "rand_max": 0.5,
+        "rand_multiplies_tier": true,
+        "fixed_once_determined": true,
+        "price_tier_step": 0.5,
+        "level_tier_offsets": [
+          {
+            "offset": -1,
+            "weight": 0.2
+          },
+          {
+            "offset": 0,
+            "weight": 0.63
+          },
+          {
+            "offset": 1,
+            "weight": 0.15
+          },
+          {
+            "offset": 2,
+            "weight": 0.02
+          }
+        ]
+      },
+      "attribute_generation": {
+        "chance": 0.2,
+        "additional_attribute_chance": 0.2,
+        "max_attributes_per_item": 2,
+        "slot_allowed_attributes": {
+          "weapon": [
+            "ignite",
+            "lifesteal"
+          ],
+          "equipment": [
+            "thorns"
+          ]
+        },
+        "price_bonus": {
+          "ignite": 0.3,
+          "thorns": 0.3,
+          "lifesteal": 0.5
+        }
+      }
+    }
+  },
+  "combat_system": {
+    "llm_environment_enabled": false,
+    "precision_policy": {
+      "internal_calculation": "float",
+      "player_display": "round"
+    },
+    "level_scaling": {
+      "base": 1.0,
+      "per_level_step": 0.5
+    },
+    "attribute_rules": {
+      "ignite": {
+        "trigger": "on_attack_hit_with_probability",
+        "instant_activate": true,
+        "fixed_on_monster": true,
+        "refresh_duration_on_reapply": true,
+        "damage_chance_once_ignited": 1.0,
+        "item_params": [
+          "damage",
+          "rounds",
+          "probability"
+        ]
+      },
+      "lifesteal": {
+        "trigger": "on_successful_attack_damage_gt_zero",
+        "modes": {
+          "flat": {
+            "item_params": [
+              "heal_amount",
+              "probability"
+            ]
+          },
+          "percent": {
+            "item_params": [
+              "heal_ratio",
+              "probability"
+            ]
+          }
+        },
+        "damage_source_scope": "same_item_only_including_its_ignite",
+        "cap_at_max_hp": true
+      },
+      "thorns": {
+        "trigger": "on_take_damage_with_probability",
+        "target": "attacking_monster",
+        "modes": {
+          "flat": {
+            "cap_at_damage_taken": true,
+            "item_params": [
+              "reflect_damage",
+              "probability"
+            ]
+          },
+          "percent": {
+            "max_ratio": 1.0,
+            "item_params": [
+              "reflect_ratio",
+              "probability"
+            ]
+          },
+          "enemy_atk_ratio": {
+            "item_params": [
+              "reflect_ratio",
+              "min_reflect",
+              "probability"
+            ]
+          },
+          "enemy_atk_ratio_tier_mult": {
+            "item_params": [
+              "reflect_ratio",
+              "min_base_reflect",
+              "tier_multiplier",
+              "probability"
+            ]
+          },
+          "tier_flat": {
+            "item_params": [
+              "reflect_damage",
+              "probability"
+            ]
+          },
+          "enemy_atk_tier_scaled": {
+            "item_params": [
+              "reflect_ratio",
+              "tier",
+              "probability"
+            ]
+          }
+        },
+        "deduct_enemy_def": false,
+        "reduces_player_hurt": false,
+        "apply_min_damage_and_lethal_threshold": true,
+        "require_player_alive": true
+      }
+    },
+    "normal_fight": {
+      "min_monsters": 1,
+      "max_monsters": 3,
+      "monster_count_weights": {
+        "1": 0.3,
+        "2": 0.6,
+        "3": 0.1
+      },
+      "mob_pool": [
+        {
+          "id": "mob_dungeon_stalker",
+          "name": "Dungeon Stalker",
+          "name_zh": "地城潛行者",
+          "weight": 0.3,
+          "base_stats": {
+            "hp": 4.0,
+            "atk": 1.0,
+            "def": 0.0
+          },
+          "attack_interval": 1
+        },
+        {
+          "id": "mob_ironback_beetle",
+          "name": "Ironback Beetle",
+          "name_zh": "鐵背重甲蟲",
+          "weight": 0.3,
+          "base_stats": {
+            "hp": 3.0,
+            "atk": 1.0,
+            "def": 1.0
+          },
+          "attack_interval": 1
+        },
+        {
+          "id": "mob_moss_shambler",
+          "name": "Moss Shambler",
+          "name_zh": "苔蘚蹣跚怪",
+          "weight": 0.3,
+          "base_stats": {
+            "hp": 5.0,
+            "atk": 0.4,
+            "def": 0.0
+          },
+          "attack_interval": 1
+        },
+        {
+          "id": "mob_siege_crusher",
+          "name": "Siege Crusher",
+          "name_zh": "攻城重錘手",
+          "weight": 0.1,
+          "base_stats": {
+            "hp": 4.0,
+            "atk": 2.0,
+            "def": 0.0
+          },
+          "attack_interval": 2
+        }
+      ],
+      "scaling": {
+        "initial_room_multi": 0.0,
+        "room_multi_increment_per_level": 0.15,
+        "room_multi_increment_max": 0.5,
+        "reset_on_new_level": false
+      },
+      "rewards": {
+        "gold_formula": {
+          "per_level": 5,
+          "min_offset": 0,
+          "max_offset": 5
+        },
+        "item_drop_chance": 0.3,
+        "drop_allowed_classes": [
+          "weapons",
+          "equipments",
+          "consumables"
+        ],
+        "drop_tier_mode": "shop_distribution",
+        "drop_affix_chance": 0.3
+      }
+    },
+    "boss_fight": {
+      "no_repeat_per_run": true,
+      "scaling": {
+        "rand_min": 0.0,
+        "rand_max": 1.0,
+        "hp_level_multi_power": 2,
+        "atk_def_level_multi_power": 1
+      },
+      "rewards": {
+        "gold_formula": {
+          "per_level": 15,
+          "min_offset": 0,
+          "max_offset": 0
+        },
+        "item_drop_chance": 1.0,
+        "drop_allowed_classes": [
+          "weapons",
+          "equipments"
+        ],
+        "drop_tier_mode": "level_plus_offset",
+        "drop_tier_offset": 1,
+        "drop_affix_chance": 0.3
+      },
+      "easter_egg_boss": {
+        "secret_code": "PARADOX",
+        "id": "boss_paradox_sovereign",
+        "name": "Nihilus, the Paradox Sovereign",
+        "name_zh": "悖論君王・尼希魯斯",
+        "base_stats": {
+          "hp": 77.0,
+          "atk": 2.0,
+          "def": 0.0
+        },
+        "display_ability": "???",
+        "ability": {
+          "type": "paradox_polarity_trial",
+          "polarity_flip_round": 3,
+          "wrong_polarity_heal": 10.0,
+          "exact_lethal_hp": 1.0,
+          "death_freeze_seconds": 3.0,
+          "hidden_enrage_round": 6,
+          "hidden_enrage_atk": 21.0,
+          "displayed_atk": 2.0
+        }
+      },
+      "boss_pool": [
+        {
+          "id": "boss_clockwork_executioner",
+          "name": "Malakor, the Clockwork Executioner",
+          "name_zh": "發條處刑者・馬拉科",
+          "base_stats": {
+            "hp": 30.0,
+            "atk": 6.0,
+            "def": 3.0
+          },
+          "ability": {
+            "type": "periodic_atk_surge",
+            "every_n_rounds": 2,
+            "atk_multiplier": 1.2,
+            "accumulative": false,
+            "description": "Every 2nd round, Malakor's gears overdrive, multiplying his ATK by 1.2x for that round.",
+            "description_zh": "每 2 個回合（偶數回合），馬拉科的齒輪超載運轉，該回合攻擊力提升為 1.2 倍。"
+          }
+        },
+        {
+          "id": "boss_molten_behemoth",
+          "name": "Vorath, the Molten Behemoth",
+          "name_zh": "熔核巨獸・沃拉斯",
+          "base_stats": {
+            "hp": 30.0,
+            "atk": 4.0,
+            "def": 2.0
+          },
+          "ability": {
+            "type": "cumulative_round_growth",
+            "atk_gain": 1.0,
+            "def_gain": 0.4,
+            "accumulative": true,
+            "description": "At the end of every round, Vorath tempers its magma shell, permanently gaining +1 ATK and +0.4 DEF.",
+            "description_zh": "每回合結束時，沃拉斯淬煉熔岩甲殼，永久獲得 ATK +1 與 DEF +0.4（可無限疊加）。"
+          }
+        },
+        {
+          "id": "boss_aegis_colossus",
+          "name": "Aurelius, the Aegis Colossus",
+          "name_zh": "神盾巨像・奧瑞利烏斯",
+          "base_stats": {
+            "hp": 20.0,
+            "atk": 6.0,
+            "def": 8.0
+          },
+          "ability": {
+            "type": "periodic_def_halve",
+            "every_n_rounds": 2,
+            "def_multiplier": 0.5,
+            "accumulative": false,
+            "description": "Every 2nd round, Aurelius vents heat and lowers its guard, halving its DEF for that round.",
+            "description_zh": "每 2 個回合（偶數回合），奧瑞利烏斯排熱散壓並卸下重盾，該回合防禦力減半。"
+          }
+        },
+        {
+          "id": "boss_bloodbound_berserker",
+          "name": "Kaelen, the Bloodbound Berserker",
+          "name_zh": "血誓狂戰士・凱倫",
+          "base_stats": {
+            "hp": 30.0,
+            "atk": 6.0,
+            "def": 3.0
+          },
+          "ability": {
+            "type": "low_hp_enrage",
+            "hp_threshold_ratio": 0.2,
+            "atk_multiplier": 2.0,
+            "permanent": true,
+            "description": "Once Kaelen's HP drops to 20% or below of his starting Max HP, he enters a permanent frenzy with 2x ATK.",
+            "description_zh": "當凱倫的生命值降至初始最大生命值的 20% 或以下時，進入永久血怒狂暴，攻擊力翻倍（2 倍）。"
+          }
+        },
+        {
+          "id": "boss_mirrorthorn_sovereign",
+          "name": "Vespera, the Mirror-Thorn Sovereign",
+          "name_zh": "鏡棘君王・薇絲佩拉",
+          "base_stats": {
+            "hp": 10.0,
+            "atk": 4.0,
+            "def": 0.0
+          },
+          "dynamic_def_mode": "max_player_atk_minus_level_or_level",
+          "ability": {
+            "type": "thorns_vulnerability",
+            "thorns_damage_multiplier": 1.5,
+            "description": "DEF dynamically equals max(Hero ATK - Level, Level). Thorns damage reflected onto Vespera is multiplied by 1.5x.",
+            "description_zh": "防禦力動態等於 max(勇者 ATK - 層數, 層數)，且勇者的荊棘反傷對其造成 1.5 倍傷害。"
+          }
+        },
+        {
+          "id": "boss_crimson_mirror",
+          "name": "Sanguis, the Crimson Mirror",
+          "name_zh": "猩紅鏡魔・桑吉斯",
+          "base_stats": {
+            "hp": 10.0,
+            "atk": 4.0,
+            "def": 0.0
+          },
+          "dynamic_def_mode": "max_player_atk_minus_level_or_level",
+          "ability": {
+            "type": "lifesteal_backlash",
+            "lifesteal_damage_multiplier": 1.5,
+            "description": "DEF dynamically equals max(Hero ATK - Level, Level). Hero Lifesteal triggers no longer heal the Hero, instead dealing 1.5x of the heal amount as direct damage to Sanguis.",
+            "description_zh": "防禦力動態等於 max(勇者 ATK - 層數, 層數)，且勇者觸發吸血時不再回血，改為對桑吉斯造成 1.5 倍治療量的直接傷害。"
+          }
+        },
+        {
+          "id": "boss_doomsday_pendulum",
+          "name": "Chronos, the Doomsday Pendulum",
+          "name_zh": "末日鐘擺・克洛諾斯",
+          "base_stats": {
+            "hp": 30.0,
+            "atk": 10000.0,
+            "def": 0.0
+          },
+          "ability": {
+            "type": "attack_only_on_round",
+            "attack_round": 5,
+            "description": "Chronos charges silently for 4 rounds and unleashes a 10,000 ATK annihilation strike only on Round 5.",
+            "description_zh": "克洛諾斯前 4 回合沉默蓄力，僅在第 5 回合揮出高達 10,000 攻擊力的終焉審判。"
+          }
+        },
+        {
+          "id": "boss_twin_dreadlords",
+          "name": "Castor & Pollux, the Twin Dreadlords",
+          "name_zh": "雙生懼王・卡斯托與波魯克斯",
+          "twin_names": [
+            "Castor, Twin Dreadlord",
+            "Pollux, Twin Dreadlord"
+          ],
+          "twin_names_zh": [
+            "雙生懼王・卡斯托",
+            "雙生懼王・波魯克斯"
+          ],
+          "base_stats": {
+            "hp": 20.0,
+            "atk": 3.0,
+            "def": 1.0
+          },
+          "ability": {
+            "type": "twin_vengeance_enrage",
+            "delay_rounds": 1,
+            "curr_hp_multiplier": 2.5,
+            "atk_multiplier": 2.0,
+            "def_multiplier": 2.0,
+            "description": "Two Twin Dreadlords fight together. When one falls, the survivor awakens after 1 round with 2.5x current HP, 2x ATK, and 2x DEF.",
+            "description_zh": "兩位雙生懼王聯手出戰；當其中一人陣亡，倖存者將在 1 回合後覺醒，當前 HP 變為 2.5 倍、ATK 變為 2 倍、DEF 變為 2 倍。"
+          }
+        }
+      ]
+    }
+  },
+  "player_defaults": {
+    "initial_hp": 20.0,
+    "initial_max_hp": 20.0,
+    "level_max_hp_scaling": {
+      "base": 20.0,
+      "per_level": 10.0,
+      "heal_on_boost": false,
+      "heal_after_defeating_boss": true
+    },
+    "initial_atk": 3.0,
+    "initial_def": 0.0,
+    "initial_gold": 10,
+    "slots": {
+      "weapon_slots": 1,
+      "equipment_slots": 3,
+      "consumable_slots": 2
+    }
+  },
+  "easter_egg_items": [
+    {
+      "id": "egg_wpn_dawnbreaker",
+      "name": "Dawnbreaker Claymore",
+      "name_zh": "破曉聖裁重劍",
+      "slot_type": "weapon",
+      "tier": 0,
+      "price": 20,
+      "stat_bonuses": {
+        "atk": 2.0,
+        "def": 0.0,
+        "max_hp": 0.0
+      },
+      "secret_toggle": {
+        "hidden_from_summary": true,
+        "irreversible": true,
+        "toggled_stat_bonuses": {
+          "atk": -20.0,
+          "def": 0.0,
+          "max_hp": 0.0
+        }
+      },
+      "possible_affixes": {}
+    },
+    {
+      "id": "egg_eqp_astral_veil",
+      "name": "Astral Veil",
+      "name_zh": "星界幻影薄紗",
+      "slot_type": "equipment",
+      "tier": 0,
+      "price": 20,
+      "stat_bonuses": {
+        "atk": 0.0,
+        "def": 0.0,
+        "max_hp": 0.0
+      },
+      "def_multiplier": 0.0,
+      "possible_affixes": {}
+    },
+    {
+      "id": "egg_con_elixir_of_ascension",
+      "name": "Elixir of Ascension",
+      "name_zh": "飛昇蛻變靈藥",
+      "slot_type": "consumable",
+      "tier": 0,
+      "price": 20,
+      "in_fight_only": false,
+      "effect_type": "permanent_all_stat_shift",
+      "hp_delta": -5.0,
+      "max_hp_delta": -5.0,
+      "atk_delta": -5.0,
+      "def_delta": -5.0
+    }
+  ],
+  "item_catalog": {
+    "weapons": [
+      {
+        "id": "wpn_cinderfang",
+        "name": "Cinderfang Broadsword",
+        "name_zh": "燼牙闊劍",
+        "slot_type": "weapon",
+        "stat_bonuses": {
+          "atk": 2.0,
+          "def": 0.0,
+          "max_hp": 0.0
+        },
+        "price_min": 8,
+        "price_max": 12,
+        "possible_affixes": {
+          "ignite": {
+            "roll_chance": 0.2,
+            "rounds_per_tier": 1,
+            "damage_source": "weapon_atk",
+            "damage_ratio": 0.1,
+            "min_damage": 1.0,
+            "prob_per_tier": 0.1,
+            "max_prob": 1.0
+          },
+          "lifesteal": {
+            "roll_chance": 0.2,
+            "mode": "flat",
+            "heal_source": "weapon_atk",
+            "heal_ratio": 0.1,
+            "min_heal": 1.0,
+            "prob_per_tier": 0.1,
+            "max_prob": 1.0
+          }
+        }
+      },
+      {
+        "id": "wpn_whisperfang",
+        "name": "Whisperfang Dirk",
+        "name_zh": "低語毒匕",
+        "slot_type": "weapon",
+        "stat_bonuses": {
+          "atk": 1.0,
+          "def": 0.0,
+          "max_hp": 0.0
+        },
+        "price_min": 8,
+        "price_max": 12,
+        "possible_affixes": {
+          "ignite": {
+            "roll_chance": 0.5,
+            "rounds_per_tier": 1,
+            "rounds_offset": 1,
+            "damage_per_tier": 1.0,
+            "damage_offset": 1.0,
+            "fixed_prob": 0.5
+          },
+          "lifesteal": {
+            "roll_chance": 0.1,
+            "mode": "flat",
+            "fixed_heal": 1.0,
+            "prob_per_tier": 0.1,
+            "max_prob": 1.0
+          }
+        }
+      },
+      {
+        "id": "wpn_ironclad_greataxe",
+        "name": "Ironclad Greataxe",
+        "name_zh": "重鐵破甲巨斧",
+        "slot_type": "weapon",
+        "stat_bonuses": {
+          "atk": 3.0,
+          "def": -1.0,
+          "max_hp": 0.0
+        },
+        "price_min": 8,
+        "price_max": 12,
+        "possible_affixes": {
+          "ignite": {
+            "roll_chance": 0.1,
+            "rounds_per_tier": 1,
+            "fixed_damage": 1.0,
+            "prob_per_tier": 0.1,
+            "max_prob": 1.0
+          },
+          "lifesteal": {
+            "roll_chance": 0.3,
+            "mode": "flat",
+            "heal_source": "weapon_atk",
+            "heal_ratio": 0.1,
+            "min_heal": 1.0,
+            "fixed_prob": 0.3
+          }
+        }
+      }
+    ],
+    "equipments": [
+      {
+        "id": "eqp_gargoyle_pauldrons",
+        "name": "Gargoyle-Scale Pauldrons",
+        "name_zh": "石像鬼鱗肩甲",
+        "slot_type": "equipment",
+        "stat_bonuses": {
+          "atk": 0.0,
+          "def": 1.0,
+          "max_hp": 0.0
+        },
+        "price_min": 6,
+        "price_max": 10,
+        "possible_affixes": {
+          "thorns": {
+            "roll_chance": 0.2,
+            "mode": "enemy_atk_ratio",
+            "reflect_source": "enemy_atk",
+            "reflect_ratio": 0.1,
+            "min_reflect_per_tier": 1.0,
+            "prob_per_tier": 0.1,
+            "max_prob": 1.0
+          }
+        }
+      },
+      {
+        "id": "eqp_briarweave_cloak",
+        "name": "Briarweave Cloak",
+        "name_zh": "荊棘編織斗篷",
+        "slot_type": "equipment",
+        "stat_bonuses": {
+          "atk": 0.0,
+          "def": 1.0,
+          "max_hp": 0.0
+        },
+        "price_min": 8,
+        "price_max": 12,
+        "possible_affixes": {
+          "thorns": {
+            "roll_chance": 0.5,
+            "mode": "enemy_atk_ratio_tier_mult",
+            "reflect_ratio": 0.1,
+            "min_base_reflect": 2.0,
+            "fixed_prob": 0.5
+          }
+        }
+      },
+      {
+        "id": "eqp_verdant_bulwark",
+        "name": "Verdant Bulwark",
+        "name_zh": "翡翠生命壁壘",
+        "slot_type": "equipment",
+        "stat_bonuses": {
+          "atk": 0.0,
+          "def": 1.0,
+          "max_hp": 3.0
+        },
+        "price_min": 6,
+        "price_max": 10,
+        "possible_affixes": {
+          "thorns": {
+            "roll_chance": 0.1,
+            "mode": "tier_flat",
+            "reflect_per_tier": 3.0,
+            "prob_per_tier": 0.1,
+            "max_prob": 1.0
+          }
+        }
+      },
+      {
+        "id": "eqp_warlords_battlegear",
+        "name": "Warlord's Battlegear",
+        "name_zh": "軍閥雙態戰甲",
+        "slot_type": "equipment",
+        "toggleable_modes": [
+          "atk",
+          "def"
+        ],
+        "default_toggle_mode": "atk",
+        "stat_bonuses": {
+          "atk": 3.0,
+          "def": 3.0,
+          "max_hp": 0.0
+        },
+        "price_min": 10,
+        "price_max": 12,
+        "possible_affixes": {}
+      },
+      {
+        "id": "eqp_bloodforged_carapace",
+        "name": "Bloodforged Carapace",
+        "name_zh": "血鑄重甲",
+        "slot_type": "equipment",
+        "stat_bonuses": {
+          "atk": 0.0,
+          "def": 3.0,
+          "max_hp": -3.0
+        },
+        "min_hp_after_equip": 5.0,
+        "price_min": 8,
+        "price_max": 10,
+        "possible_affixes": {
+          "thorns": {
+            "roll_chance": 0.3,
+            "mode": "enemy_atk_tier_scaled",
+            "reflect_ratio": 0.1,
+            "fixed_prob": 0.5
+          }
+        }
+      }
+    ],
+    "consumables": [
+      {
+        "id": "con_crimson_dew",
+        "name": "Crimson Dew Vial",
+        "name_zh": "緋紅治癒露水",
+        "slot_type": "consumable",
+        "in_fight_only": false,
+        "effect_type": "instant_heal",
+        "heal_amount": 5.0,
+        "price_min": 6,
+        "price_max": 10
+      },
+      {
+        "id": "con_swiftstrike_tincture",
+        "name": "Swiftstrike Tincture",
+        "name_zh": "疾風強襲酊劑",
+        "slot_type": "consumable",
+        "in_fight_only": true,
+        "effect_type": "temp_atk_boost",
+        "atk_bonus": 2.0,
+        "max_duration": 2,
+        "accumulative": false,
+        "price_min": 8,
+        "price_max": 12
+      },
+      {
+        "id": "con_stonebark_salve",
+        "name": "Stonebark Salve",
+        "name_zh": "石膚護體藥膏",
+        "slot_type": "consumable",
+        "in_fight_only": true,
+        "effect_type": "temp_def_boost",
+        "def_bonus": 2.0,
+        "max_duration": 2,
+        "accumulative": false,
+        "price_min": 8,
+        "price_max": 12
+      },
+      {
+        "id": "con_heartbloom_brew",
+        "name": "Heartbloom Brew",
+        "name_zh": "心花生命佳釀",
+        "slot_type": "consumable",
+        "in_fight_only": true,
+        "effect_type": "temp_max_hp_boost",
+        "max_hp_bonus": 3.0,
+        "hp_bonus": 3.0,
+        "max_duration": 2,
+        "accumulative": false,
+        "price_min": 8,
+        "price_max": 12
+      },
+      {
+        "id": "con_berserkers_draught",
+        "name": "Berserker's Draught",
+        "name_zh": "狂戰士烈酒",
+        "slot_type": "consumable",
+        "in_fight_only": true,
+        "effect_type": "berserk_stance",
+        "atk_multiplier": 2.0,
+        "override_def": 0.0,
+        "hp_cost": 10.0,
+        "min_required_hp_exclusive": 10.0,
+        "duration": 1,
+        "affected_by_tier": false,
+        "accumulative": false,
+        "price_min": 12,
+        "price_max": 12
+      }
+    ]
+  }
+}

@@ -1,0 +1,575 @@
+{
+  "recorded_at": "2026-12-04T21:14:13",
+  "language": "zh",
+  "run_status": "DEFEATED",
+  "easter_egg_run": false,
+  "level_reached": 1,
+  "total_levels": 3,
+  "explored_rooms": 17,
+  "room_multi": 2.4,
+  "achievements_unlocked_this_run": [],
+  "final_status": {
+    "hp": 0,
+    "max_hp": 23,
+    "atk": 12,
+    "def": 1,
+    "gold": 1,
+    "weapons": [
+      "[T2] 重鐵破甲巨斧（ATK +6，DEF -1）"
+    ],
+    "equipments": [
+      "[T1] 軍閥雙態戰甲（按 [T] 切換：[ATK +3 啟用中] 或 DEF +3）",
+      "[T1] 石像鬼鱗肩甲（DEF +1）",
+      "[T1] 翡翠生命壁壘（DEF +1，最大生命 +3） {荊棘 3 傷害 @10%機率}"
+    ],
+    "consumables": [
+      "[T1] 疾風強襲酊劑（限戰鬥中：ATK +2，持續 1 次攻擊回合）",
+      "[T2] 石膚護體藥膏（限戰鬥中：DEF +2，持續 2 回合）"
+    ]
+  },
+  "summary": {
+    "bard_summary": "在第 1 層的終章，波魯克斯的陰影奪走我的光\nHP 為 0，ATK 12、DEF 1 的身軀仍握著 [T2] 重鐵破甲巨斧的光\n裝備繁多但堅固，軍閥雙態戰甲在攻防之間抽出影\n石像鬼鱗肩甲與翡翠生命壁壘守護胸口，荊棘 3 傷害 @10%機率，如影\n靜謐靈泉休整，恢復 2 生命，金幣僅剩 1，余燼照亮遠方的星\n雖然敗北，但冒險之心仍存於我，故事如夜空中的星",
+    "run_log": [
+      "在第 1 層擊敗了 1 隻鐵背重甲蟲、1 隻苔蘚蹣跚怪，獲得 $4 金幣。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻鐵背重甲蟲，獲得 $3 金幣。",
+      "在第 1 層擊敗了 1 隻鐵背重甲蟲，獲得 $2 金幣。",
+      "在第 1 層擊敗了 1 隻地城潛行者、1 隻苔蘚蹣跚怪，獲得 $3 金幣。",
+      "在第 1 層靜謐靈泉休整，恢復了 2 生命。",
+      "在第 1 層擊敗了 1 隻地城潛行者、1 隻鐵背重甲蟲，獲得 $4 金幣。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻攻城重錘手、1 隻鐵背重甲蟲，獲得 $3 金幣。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪，獲得 $4 金幣。",
+      "在第 1 層倒在了「雙生懼王・波魯克斯」手下。"
+    ],
+    "recent_memory": [
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻攻城重錘手、1 隻鐵背重甲蟲，獲得 $3 金幣。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪，獲得 $4 金幣。",
+      "在第 1 層倒在了「雙生懼王・波魯克斯」手下。"
+    ]
+  },
+  "raw_state": {
+    "active_language": "zh",
+    "run_status": "DEFEATED",
+    "current_level": 1,
+    "room_multi": 2.4,
+    "curr_coord": [
+      4,
+      4
+    ],
+    "last_room_type": "shop",
+    "used_boss_ids": [
+      "boss_twin_dreadlords"
+    ],
+    "completed_floors_explored": 0,
+    "encounter_correct_count": 1,
+    "easter_egg_run": false,
+    "player": {
+      "hp": 0.0,
+      "base_max_hp": 20.0,
+      "max_hp": 23.0,
+      "base_atk": 3.0,
+      "base_def": 0.0,
+      "gold": 1,
+      "weapons": [
+        {
+          "id": "wpn_ironclad_greataxe",
+          "name": "重鐵破甲巨斧",
+          "slot_type": "weapon",
+          "stat_bonuses": {
+            "atk": 6.0,
+            "def": -1.0,
+            "max_hp": 0.0
+          },
+          "heal_amount": 0.0,
+          "price": 13,
+          "tier": 2,
+          "tier_rand": 0.19634527980231123,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        }
+      ],
+      "equipments": [
+        {
+          "id": "eqp_warlords_battlegear",
+          "name": "軍閥雙態戰甲",
+          "slot_type": "equipment",
+          "stat_bonuses": {
+            "atk": 3.0,
+            "def": 3.0,
+            "max_hp": 0.0
+          },
+          "heal_amount": 0.0,
+          "price": 10,
+          "tier": 1,
+          "tier_rand": 0.0,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [
+            "atk",
+            "def"
+          ],
+          "active_toggle_mode": "atk",
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        },
+        {
+          "id": "eqp_gargoyle_pauldrons",
+          "name": "石像鬼鱗肩甲",
+          "slot_type": "equipment",
+          "stat_bonuses": {
+            "atk": 0.0,
+            "def": 1.0,
+            "max_hp": 0.0
+          },
+          "heal_amount": 0.0,
+          "price": 9,
+          "tier": 1,
+          "tier_rand": 0.0,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        },
+        {
+          "id": "eqp_verdant_bulwark",
+          "name": "翡翠生命壁壘",
+          "slot_type": "equipment",
+          "stat_bonuses": {
+            "atk": 0.0,
+            "def": 1.0,
+            "max_hp": 3.0
+          },
+          "heal_amount": 0.0,
+          "price": 10,
+          "tier": 1,
+          "tier_rand": 0.0,
+          "affixes": {
+            "thorns": {
+              "mode": "tier_flat",
+              "reflect_damage": 3.0,
+              "probability": 0.1
+            }
+          },
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        }
+      ],
+      "consumables": [
+        {
+          "id": "con_swiftstrike_tincture",
+          "name": "疾風強襲酊劑",
+          "slot_type": "consumable",
+          "stat_bonuses": {},
+          "heal_amount": 0.0,
+          "price": 8,
+          "tier": 1,
+          "tier_rand": 0.0,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": true,
+          "effect_type": "temp_atk_boost",
+          "effect_params": {
+            "atk_bonus": 2.0,
+            "max_duration": 2
+          },
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        },
+        {
+          "id": "con_stonebark_salve",
+          "name": "石膚護體藥膏",
+          "slot_type": "consumable",
+          "stat_bonuses": {},
+          "heal_amount": 0.0,
+          "price": 12,
+          "tier": 2,
+          "tier_rand": 0.3377952047519742,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": true,
+          "effect_type": "temp_def_boost",
+          "effect_params": {
+            "def_bonus": 2.0,
+            "max_duration": 2
+          },
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": null
+        }
+      ]
+    },
+    "current_map": {
+      "level_num": 1,
+      "start_coord": [
+        4,
+        1
+      ],
+      "boss_coord": [
+        4,
+        4
+      ],
+      "rooms": [
+        {
+          "coord": [
+            4,
+            1
+          ],
+          "room_type": "start",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            4,
+            4
+          ],
+          "room_type": "boss",
+          "explored": true,
+          "resolved": false
+        },
+        {
+          "coord": [
+            4,
+            0
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            2,
+            1
+          ],
+          "room_type": "shop",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            3,
+            4
+          ],
+          "room_type": "shop",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            4,
+            3
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            3,
+            1
+          ],
+          "room_type": "nothing",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            0,
+            0
+          ],
+          "room_type": "heal_event",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            1,
+            1
+          ],
+          "room_type": "shop",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            2,
+            0
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            4,
+            2
+          ],
+          "room_type": "shop",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            3,
+            0
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            2,
+            3
+          ],
+          "room_type": "shop",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            3,
+            3
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            2,
+            2
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            1,
+            0
+          ],
+          "room_type": "normal_fight",
+          "explored": true,
+          "resolved": true
+        },
+        {
+          "coord": [
+            3,
+            2
+          ],
+          "room_type": "nothing",
+          "explored": true,
+          "resolved": true
+        }
+      ],
+      "edges": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    "run_log": [
+      "在第 1 層擊敗了 1 隻鐵背重甲蟲、1 隻苔蘚蹣跚怪，獲得 $4 金幣。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻鐵背重甲蟲，獲得 $3 金幣。",
+      "在第 1 層擊敗了 1 隻鐵背重甲蟲，獲得 $2 金幣。",
+      "在第 1 層擊敗了 1 隻地城潛行者、1 隻苔蘚蹣跚怪，獲得 $3 金幣。",
+      "在第 1 層靜謐靈泉休整，恢復了 2 生命。",
+      "在第 1 層擊敗了 1 隻地城潛行者、1 隻鐵背重甲蟲，獲得 $4 金幣。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻攻城重錘手、1 隻鐵背重甲蟲，獲得 $3 金幣。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪，獲得 $4 金幣。",
+      "在第 1 層倒在了「雙生懼王・波魯克斯」手下。"
+    ],
+    "recent_memory": [
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪、1 隻攻城重錘手、1 隻鐵背重甲蟲，獲得 $3 金幣。",
+      "在第 1 層擊敗了 1 隻苔蘚蹣跚怪，獲得 $4 金幣。",
+      "在第 1 層倒在了「雙生懼王・波魯克斯」手下。"
+    ]
+  }
+}
