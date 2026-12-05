@@ -1,0 +1,15 @@
+{
+  "unlocked_ids": [
+    "ach_15_rounds",
+    "ach_gold_100",
+    "ach_quiz_5"
+  ],
+  "defeated_regular_boss_ids": [
+    "boss_aegis_colossus",
+    "boss_clockwork_executioner",
+    "boss_crimson_mirror",
+    "boss_mirrorthorn_sovereign",
+    "boss_twin_dreadlords"
+  ],
+  "updated_at": "2026-12-04T22:14:12"
+}

@@ -1,0 +1,131 @@
+{
+  "recorded_at": "2026-12-04T22:08:34",
+  "language": "zh",
+  "run_status": "DEFEATED",
+  "easter_egg_run": true,
+  "level_reached": 1,
+  "total_levels": 3,
+  "explored_rooms": 0,
+  "room_multi": 0.0,
+  "achievements_unlocked_this_run": [
+    "ach_egg_weapon_toggle"
+  ],
+  "final_status": {
+    "hp": 0,
+    "max_hp": 15,
+    "atk": -22,
+    "def": 0,
+    "gold": 10,
+    "weapons": [
+      "[T0] 破曉聖裁重劍（ATK -20）"
+    ],
+    "equipments": [
+      "[T0] 星界幻影薄紗（DEF x0）"
+    ],
+    "consumables": []
+  },
+  "summary": {
+    "bard_summary": "踏入悖論裂隙，幽影翻湧覆長光，僅留十金光\n持破曉聖裁重劍（ATK -20），兵器之姿昂\n星界幻影薄紗裝備，DEF x0 仍顯虛弱場\n在第 1 層倒下於悖論君王尼希魯斯手下，英魂待新篇翔",
+    "run_log": [
+      "透過神秘暗號踏入了「悖論裂隙」。",
+      "在第 1 層倒在了「悖論君王・尼希魯斯」手下。"
+    ],
+    "recent_memory": [
+      "踏入了悖論裂隙。",
+      "在第 1 層倒在了「悖論君王・尼希魯斯」手下。"
+    ]
+  },
+  "raw_state": {
+    "active_language": "zh",
+    "run_status": "DEFEATED",
+    "current_level": 1,
+    "room_multi": 0.0,
+    "curr_coord": [
+      0,
+      0
+    ],
+    "last_room_type": "boss",
+    "used_boss_ids": [],
+    "completed_floors_explored": 0,
+    "encounter_correct_count": 0,
+    "easter_egg_run": true,
+    "player": {
+      "hp": 0.0,
+      "base_max_hp": 15.0,
+      "max_hp": 15.0,
+      "base_atk": -2.0,
+      "base_def": -5.0,
+      "gold": 10,
+      "weapons": [
+        {
+          "id": "egg_wpn_dawnbreaker",
+          "name": "破曉聖裁重劍",
+          "slot_type": "weapon",
+          "stat_bonuses": {
+            "atk": -20.0,
+            "def": 0.0,
+            "max_hp": 0.0
+          },
+          "heal_amount": 0.0,
+          "price": 20,
+          "tier": 0,
+          "tier_rand": 0.0,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": {
+            "hidden_from_summary": true,
+            "irreversible": true,
+            "toggled_stat_bonuses": {
+              "atk": -20.0,
+              "def": 0.0,
+              "max_hp": 0.0
+            }
+          },
+          "secret_toggled_done": true,
+          "def_multiplier": null
+        }
+      ],
+      "equipments": [
+        {
+          "id": "egg_eqp_astral_veil",
+          "name": "星界幻影薄紗",
+          "slot_type": "equipment",
+          "stat_bonuses": {
+            "atk": 0.0,
+            "def": 0.0,
+            "max_hp": 0.0
+          },
+          "heal_amount": 0.0,
+          "price": 20,
+          "tier": 0,
+          "tier_rand": 0.0,
+          "affixes": {},
+          "min_hp_after_equip": null,
+          "in_fight_only": false,
+          "effect_type": "instant_heal",
+          "effect_params": {},
+          "toggleable_modes": [],
+          "active_toggle_mode": null,
+          "secret_toggle": null,
+          "secret_toggled_done": false,
+          "def_multiplier": 0.0
+        }
+      ],
+      "consumables": []
+    },
+    "current_map": null,
+    "run_log": [
+      "透過神秘暗號踏入了「悖論裂隙」。",
+      "在第 1 層倒在了「悖論君王・尼希魯斯」手下。"
+    ],
+    "recent_memory": [
+      "踏入了悖論裂隙。",
+      "在第 1 層倒在了「悖論君王・尼希魯斯」手下。"
+    ]
+  }
+}
